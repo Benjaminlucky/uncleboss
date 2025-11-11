@@ -1,0 +1,17 @@
+@import "tailwindcss";
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --color-brown-50: #fdf8f5;
+  --color-brown-100: #f4e8df;
+  --color-brown-200: #e8d1bf;
+  --color-brown-300: #d6b293;
+  --color-brown-400: #b98463;
+  --color-brown-500: #996533;
+  --color-brown-600: #7c5029;
+  --color-brown-700: #5f3d20;
+  --color-brown-800: #412a16;
+  --color-brown-900: #2a1b0e;
+}
